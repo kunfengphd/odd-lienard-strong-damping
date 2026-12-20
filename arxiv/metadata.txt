@@ -1,0 +1,16 @@
+Title
+A sharp strong-damping bound for odd polynomial Liénard equations
+
+Authors
+Kun Feng
+
+Suggested primary category
+math.DS
+
+Comments
+128 pages, 1 figure. Source, interval certificates and partial Lean formalization available at https://github.com/kunfengphd/odd-lienard-strong-damping/tree/v1
+
+Abstract
+We study the limit cycles of $\ddot x+\varepsilon P(x^2)\dot x+x=0$, where $P$ is a real polynomial of degree $n\ge1$ with positive leading coefficient. For each fixed $P$, we give a computer-assisted proof that the total multiplicity of the limit cycles is at most $n$ for all sufficiently large $\varepsilon$. The threshold may depend on all coefficients. The bound is sharp in every degree. In fact, $P(z)=\prod_{i=0}^{n-1}(z-8^i)$ yields exactly $n$ simple cycles for every positive $\varepsilon$.
+
+The main difficulty occurs when two passages of a half-orbit approach the same critical level of the odd primitive. We compare the slopes and curvatures of the rescaled profiles and count their contacts with multiplicity. A common interval calculation covers the 492 even orders from 16 to 998. At a prescribed positive strength, we also realize every partition of $n\ge2$ into cycle multiplicities with only two or three positive sign changes of the damping. A mechanical example gives explicit impulse thresholds for transitions between sustained responses.

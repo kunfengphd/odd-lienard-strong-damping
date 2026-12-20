@@ -1,0 +1,6 @@
+dyadic.hpp sha256 0116083a938f7f354b245743d4152f95f4a73252dad25562e903cc54cfeef86a
+Generator seed 47098001
+Finite triples 109012 exact Fraction sign comparisons 218024
+Accepted enclosed intervals 7200 in six operation classes
+Rejected invalid enclosures, domains or nonfinite words 18
+All expected exit codes 31 through 38 observed.

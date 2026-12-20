@@ -1,0 +1,7 @@
+* -text
+*.pdf binary
+*.gz binary
+*.lean diff
+*.tex diff
+*.py diff
+

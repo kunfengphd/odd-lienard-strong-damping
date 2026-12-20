@@ -1,0 +1,57 @@
+p(3) >= 4.51628652, left contribution <= 0.06115394
+384 intervals, 550664 steps, p 2.04950879, p' 0.38073374, p-zp' 1.73130293, p'' -0.11155403
+r=-0.625 W in [-0.27616965,-0.27569776]
+r=1.3125 W in [-0.2263378,-0.22623126]
+window 1 proved: 128 boxes, 56401 steps including rejected boxes
+window 2 proved: 182 boxes, 103600 steps including rejected boxes
+window 3 proved: 256 boxes, 113215 steps including rejected boxes
+Checking order 4
+p(2.5) >= 7.77134475, left contribution <= 0.09750721
+514 intervals, 1210661 steps, p 2.81337385, p' 0.68706042, p-zp' 1.93287720, p'' -0.24990996
+r=-0.875 W in [-1.0654335,-1.0649394]
+r=1.25 W in [-0.20225645,-0.20219146]
+window 1 proved: 65 boxes, 47187 steps including rejected boxes
+window 2 proved: 27 boxes, 22480 steps including rejected boxes
+window 3 proved: 23 boxes, 13286 steps including rejected boxes
+Checking order 6
+p(2.0625) >= 10.16880667, left contribution <= 0.15013176
+1006 intervals, 2913130 steps, p 3.46182684, p' 1.04276155, p-zp' 2.16067552, p'' -0.08745989
+r=-0.9375 W in [-1.0611058,-1.0605406]
+r=1.203125 W in [-0.20836224,-0.20829874]
+window 1 proved: 33 boxes, 31530 steps including rejected boxes
+window 2 proved: 32 boxes, 39158 steps including rejected boxes
+window 3 proved: 152 boxes, 168797 steps including rejected boxes
+The first six programs passed. Displayed decimals are rounded diagnostics.
+Checking order 8
+m=8, V(2) >= 26.76287003
+1004 intervals, 2783786 steps, all strict tests passed
+r=-0.96875 W in [-1.1804454,-1.1798932]
+r=1.171875 W in [-0.24009327,-0.24004402]
+window 1 proved: 44 boxes, 69179 steps including rejected boxes
+window 2 proved: 82 boxes, 154724 steps including rejected boxes
+window 3 proved: 224 boxes, 378204 steps including rejected boxes
+Checking order 10
+m=10, V(2) >= 33.87162908
+1583 intervals, 4872634 steps, all strict tests passed
+r=-1 W in [-3.293441,-3.2913204]
+r=1.1484375 W in [-0.22600751,-0.22596294]
+window 1 proved: 46 boxes, 82418 steps including rejected boxes
+window 2 proved: 126 boxes, 265065 steps including rejected boxes
+window 3 proved: 293 boxes, 579414 steps including rejected boxes
+Checking order 12
+m=12, V(2) >= 41.12108271
+2522 intervals, 8057359 steps, all strict tests passed
+r=-1 W in [-2.3057093,-2.304829]
+r=1.1289062 W in [-0.072466551,-0.072423082]
+window 1 proved: 46 boxes, 88716 steps including rejected boxes
+window 2 proved: 120 boxes, 212934 steps including rejected boxes
+window 3 proved: 393 boxes, 776539 steps including rejected boxes
+Checking order 14
+m=14, V(2) >= 48.47229527
+3678 intervals, 12356534 steps, all strict tests passed
+r=-1 W in [-1.1026976,-1.1002019]
+r=1.1171875 W in [-0.1625697,-0.16252713]
+window 1 proved: 62 boxes, 174818 steps including rejected boxes
+window 2 proved: 190 boxes, 522452 steps including rejected boxes
+window 3 proved: 667 boxes, 1970332 steps including rejected boxes
+All fourteen programs passed. Displayed decimals are rounded diagnostics.

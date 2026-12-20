@@ -1,0 +1,150 @@
+Lean (version 4.34.0-rc2, x86_64-w64-windows-gnu, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)
+
+compile T4W00
+'T4.Witness.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Witness.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4W01
+'T4.Witness.tested0' does not depend on any axioms
+
+compile T4W02
+'T4.Witness.tested1' does not depend on any axioms
+
+compile T4W03
+'T4.Witness.tested2' does not depend on any axioms
+
+compile T4W04
+'T4.Witness.tested3' does not depend on any axioms
+
+compile T4W05
+'T4.Witness.tested4' does not depend on any axioms
+
+compile T4W06
+'T4.Witness.tested5' does not depend on any axioms
+
+compile T4W07
+'T4.Witness.tested6' does not depend on any axioms
+
+compile T4W08
+'T4.Witness.tested7' does not depend on any axioms
+
+compile T4W09
+'T4.Witness.tested8' does not depend on any axioms
+
+compile T4W10
+'T4.Witness.tested9' does not depend on any axioms
+
+compile T4W11
+'T4.Witness.tested10' does not depend on any axioms
+
+compile T4W12
+'T4.Witness.tested11' does not depend on any axioms
+
+compile T4W13
+'T4.Witness.tested12' does not depend on any axioms
+
+compile T4W14
+'T4.Witness.tested13' does not depend on any axioms
+
+compile T4W15
+'T4.Witness.tested14' does not depend on any axioms
+
+compile T4W16
+'T4.Witness.tested15' does not depend on any axioms
+
+compile T4W17
+'T4.Witness.tested16' does not depend on any axioms
+
+compile T4W18
+'T4.Witness.tested17' does not depend on any axioms
+
+compile T4W19
+'T4.Witness.tested18' does not depend on any axioms
+
+compile T4W20
+'T4.Witness.tested19' does not depend on any axioms
+
+compile T4W21
+'T4.Witness.tested20' does not depend on any axioms
+
+compile T4W22
+'T4.Witness.tested21' does not depend on any axioms
+
+compile T4W23
+'T4.Witness.tested22' does not depend on any axioms
+
+compile T4W24
+'T4.Witness.tested23' does not depend on any axioms
+
+compile T4W25
+'T4.Witness.tested24' does not depend on any axioms
+
+compile T4W26
+'T4.Witness.tested25' does not depend on any axioms
+
+compile T4W27
+'T4.Witness.tested26' does not depend on any axioms
+
+compile T4W28
+'T4.Witness.tested27' does not depend on any axioms
+
+compile T4W29
+'T4.Witness.tested28' does not depend on any axioms
+
+compile T4W30
+'T4.Witness.tested29' does not depend on any axioms
+
+compile T4W31
+'T4.Witness.tested30' does not depend on any axioms
+
+compile T4W32
+'T4.Witness.tested31' does not depend on any axioms
+
+compile T4W33
+'T4.Witness.tested32' does not depend on any axioms
+
+compile T4W34
+'T4.Witness.tested33' does not depend on any axioms
+
+compile T4Witness
+'T4.Witness.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Witness.count' does not depend on any axioms
+
+kernel replay T4W00 89
+kernel replay T4W01 3
+kernel replay T4W02 3
+kernel replay T4W03 3
+kernel replay T4W04 3
+kernel replay T4W05 3
+kernel replay T4W06 3
+kernel replay T4W07 3
+kernel replay T4W08 3
+kernel replay T4W09 3
+kernel replay T4W10 3
+kernel replay T4W11 3
+kernel replay T4W12 3
+kernel replay T4W13 3
+kernel replay T4W14 3
+kernel replay T4W15 3
+kernel replay T4W16 3
+kernel replay T4W17 3
+kernel replay T4W18 3
+kernel replay T4W19 3
+kernel replay T4W20 3
+kernel replay T4W21 3
+kernel replay T4W22 3
+kernel replay T4W23 3
+kernel replay T4W24 3
+kernel replay T4W25 3
+kernel replay T4W26 3
+kernel replay T4W27 3
+kernel replay T4W28 3
+kernel replay T4W29 3
+kernel replay T4W30 3
+kernel replay T4W31 3
+kernel replay T4W32 3
+kernel replay T4W33 3
+kernel replay T4W34 3
+kernel replay T4Witness 70
+done 36 modules, 261 entries
+

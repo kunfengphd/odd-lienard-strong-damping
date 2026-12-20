@@ -1,0 +1,602 @@
+Lean (version 4.34.0-rc2, x86_64-w64-windows-gnu, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)
+compile T4Envelope
+'T4.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.strict_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.no_interior_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.changes_le' depends on axioms: [propext, Quot.sound]
+'T4.sign_parity' depends on axioms: [propext, Quot.sound]
+
+compile T4Abel
+'T4.Abel.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Abel.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Abel.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Abel.stationarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Barrier
+'T4.large_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.strip_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.uniform_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.split_budget' depends on axioms: [propext, Quot.sound]
+'T4.valley_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.valley_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.abel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.parity_drop' depends on axioms: [propext, Quot.sound]
+
+compile T4Contacts
+'T4.Contacts.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Contacts.Window.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Contacts.Window.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Contacts.Window.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Contacts.Window.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Cutoff
+'T4.Cutoff.insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cutoff.order8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cutoff.order10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cutoff.order12' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Design
+'T4.Design.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Design.rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Design.offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Design.losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Design.orders' depends on axioms: [propext, Quot.sound]
+'T4.Design.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Design.work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Design.shifted_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Effective
+'T4.Effective.resonance66' depends on axioms: [propext, Quot.sound]
+'T4.Effective.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Effective.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Effective.bend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Effective.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4First
+'T4.First.equal_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.First.order_at_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.First.fourth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.First.first_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.First.five_changes' depends on axioms: [propext, Quot.sound]
+
+compile T4Fourteen
+'T4.Fourteen.order14' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Implicit
+'T4.Implicit.graph_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Implicit.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Implicit.strict_bend' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Joint
+'T4.Joint.opposite_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Joint.kernel_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Joint.two_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Joint.fourth_and_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Joint.branch_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Joint.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Joint.small_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Matched
+'T4.Matched.basic_inflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Matched.inflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Matched.cut_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Matched.outflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Matched.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Matched.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Matched.order_cost' depends on axioms: [propext, Quot.sound]
+
+compile T4Memory
+'T4.Memory.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Memory.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Memory.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Memory.memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Negative
+'T4.Negative.jetBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Negative.jetTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Negative.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Negative.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Negative.moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Negative.fixedLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Negative.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Negative.strictBend' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Orders
+'T4.Orders.resonance' depends on axioms: [propext, Quot.sound]
+'T4.Orders.first_example' does not depend on any axioms
+'T4.Orders.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Orders.count' depends on axioms: [propext, Quot.sound]
+
+compile T4Packing
+'T4.Packing.mass_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Packing.zero_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Packing.coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Packing.shift_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Packing.budget_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Packing.quartic_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Packing.quarter_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Packing.cannot_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Peak
+'T4.Peak.descending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Peak.Single.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Peak.Single.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Peak.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Peak.elasticity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4RealArcs
+'T4.RealArcs.root_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.RealArcs.two_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.RealArcs.first_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.RealArcs.middle_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.RealArcs.third_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.RealArcs.repeated_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Response
+'T4.Response.Test.graph_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Response.Test.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Response.Test.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Response.Test.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Response.Test.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Response.Test.dcrit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Response.Test.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Response.Test.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Response.Test.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4RolleChain
+'T4.Multiplicity.Chain.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Chain.rolle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.lift_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.empty_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.bend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Scales
+'T4.Scales.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Scales.ninth_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Scales.all_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Scales.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Scales.quartic_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Scales.gap_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Scales.gap_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Scales.gap_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Scales.product_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Scales.dense_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Strength
+'T4.Strength.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Strength.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Sum
+'T4.Multiplicity.Chain.split_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.join_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.linear_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.double_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Piece.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.global_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Surplus
+'T4.Surplus.deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Surplus.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Surplus.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Terminal
+'T4.Terminal.moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Terminal.positive_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Terminal.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Terminal.beta_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Terminal.resonance_degree' depends on axioms: [propext, Quot.sound]
+'T4.Terminal.equal_order_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Transport
+'T4.Transport.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Transport.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Turning
+'T4.Turning.record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Turning.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Turning.cubic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Turning.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Turning.terminal_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Turning.upper_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Turning.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4W00
+'T4.Witness.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Witness.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4W01
+'T4.Witness.tested0' does not depend on any axioms
+
+compile T4W02
+'T4.Witness.tested1' does not depend on any axioms
+
+compile T4W03
+'T4.Witness.tested2' does not depend on any axioms
+
+compile T4W04
+'T4.Witness.tested3' does not depend on any axioms
+
+compile T4W05
+'T4.Witness.tested4' does not depend on any axioms
+
+compile T4W06
+'T4.Witness.tested5' does not depend on any axioms
+
+compile T4W07
+'T4.Witness.tested6' does not depend on any axioms
+
+compile T4W08
+'T4.Witness.tested7' does not depend on any axioms
+
+compile T4W09
+'T4.Witness.tested8' does not depend on any axioms
+
+compile T4W10
+'T4.Witness.tested9' does not depend on any axioms
+
+compile T4W11
+'T4.Witness.tested10' does not depend on any axioms
+
+compile T4W12
+'T4.Witness.tested11' does not depend on any axioms
+
+compile T4W13
+'T4.Witness.tested12' does not depend on any axioms
+
+compile T4W14
+'T4.Witness.tested13' does not depend on any axioms
+
+compile T4W15
+'T4.Witness.tested14' does not depend on any axioms
+
+compile T4W16
+'T4.Witness.tested15' does not depend on any axioms
+
+compile T4W17
+'T4.Witness.tested16' does not depend on any axioms
+
+compile T4W18
+'T4.Witness.tested17' does not depend on any axioms
+
+compile T4W19
+'T4.Witness.tested18' does not depend on any axioms
+
+compile T4W20
+'T4.Witness.tested19' does not depend on any axioms
+
+compile T4W21
+'T4.Witness.tested20' does not depend on any axioms
+
+compile T4W22
+'T4.Witness.tested21' does not depend on any axioms
+
+compile T4W23
+'T4.Witness.tested22' does not depend on any axioms
+
+compile T4W24
+'T4.Witness.tested23' does not depend on any axioms
+
+compile T4W25
+'T4.Witness.tested24' does not depend on any axioms
+
+compile T4W26
+'T4.Witness.tested25' does not depend on any axioms
+
+compile T4W27
+'T4.Witness.tested26' does not depend on any axioms
+
+compile T4W28
+'T4.Witness.tested27' does not depend on any axioms
+
+compile T4W29
+'T4.Witness.tested28' does not depend on any axioms
+
+compile T4W30
+'T4.Witness.tested29' does not depend on any axioms
+
+compile T4W31
+'T4.Witness.tested30' does not depend on any axioms
+
+compile T4W32
+'T4.Witness.tested31' does not depend on any axioms
+
+compile T4W33
+'T4.Witness.tested32' does not depend on any axioms
+
+compile T4W34
+'T4.Witness.tested33' does not depend on any axioms
+
+compile T4Witness
+'T4.Witness.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Witness.count' does not depend on any axioms
+
+compile T4YClosed
+'T4.Witness.index_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Witness.real_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZPartition
+'T4.Multiplicity.Partition.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Partition.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZWitness
+'T4.Witness.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Witness.covered_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZReturn
+'T4.Multiplicity.van_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.van_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.chart_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.square_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.return_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Regular.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Returns.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.return_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZSlope
+'T4.Multiplicity.exp_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Slope.jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Slope.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Slope.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.LocalBounds.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.count_from_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZTotal
+'T4.Multiplicity.Sites.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.degree_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Regions.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.count_from_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZCycles
+'T4.Multiplicity.no_two_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.FullShot.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.FullReturns.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.full_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZGeometry
+'T4.Multiplicity.Geometry.Shape.preceding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Geometry.Occupied.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Geometry.Occupied.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Geometry.Sweep.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Geometry.Sweep.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Geometry.Blocks.regions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Multiplicity.Geometry.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZMesh
+'T4.Witness.mesh_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Witness.runGrid_ok' depends on axioms: [propext, Quot.sound]
+'T4.Witness.onGrid_ok' depends on axioms: [propext, Quot.sound]
+'T4.Witness.accepted' does not depend on any axioms
+'T4.Witness.retries' does not depend on any axioms
+'T4.Witness.all_nodes' does not depend on any axioms
+'T4.Witness.aligned' does not depend on any axioms
+'T4.Witness.stored_grid' depends on axioms: [propext, Quot.sound]
+
+compile T4ZZZNodes
+'T4.Witness.chk_spec' depends on axioms: [propext, Quot.sound]
+'T4.Witness.stop_spec' depends on axioms: [propext, Quot.sound]
+'T4.Witness.with_stop' depends on axioms: [propext, Quot.sound]
+
+compile T4ZZZPhase
+'T4.Phase.Flow.constancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Flow.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.curve_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Flow.cross_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Flow.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Flow.log_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Ends.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Flow.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Flow.liouville' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Ends.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Ends.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Ends.dhalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Ends.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Ends.slope_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Ends.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZQuartic
+'T4.QuarticAbel.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.QuarticAbel.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.QuarticAbel.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.QuarticAbel.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.QuarticAbel.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZSpeed
+'T4.Speed.ratio_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Speed.safe_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Speed.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Speed.rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Speed.falling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Speed.upperB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Speed.lowerB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Speed.grow_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Speed.encloseA' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZStep
+'T4.Cell.last_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.strict_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.Prefix.est' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.Loss.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.slope_from_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZTail
+'T4.Cell.positive_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.tail_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZTiming
+'T4.Phase.polynomial_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.inverse_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.chart_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.local_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.analytic_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Visit.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Flow.from_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZVisit
+'T4.Phase.first_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.First.analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.First.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Flow.from_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.count_at_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZWeight
+'T4.Cell.Source.est' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.Path.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.Path.prefixData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.Path.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.transport_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZWindow
+'T4.Phase.First.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.First.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.last_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.First.orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.Flow.first_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Phase.count_from_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZXLink
+'T4.Cell.interior_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.step_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Cell.moving_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZYAbel
+'T4.VariableAbel.gap_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.VariableAbel.gap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.VariableAbel.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.VariableAbel.compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.VariableAbel.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.VariableAbel.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZZRadii
+'T4.Rad.rows_sound' depends on axioms: [propext, Quot.sound]
+'T4.Rad.check_sound' depends on axioms: [propext, Quot.sound]
+'T4.Rad.certified' does not depend on any axioms
+'T4.Rad.row_ok' depends on axioms: [propext, Quot.sound]
+'T4.Rad.record_top' depends on axioms: [propext, Quot.sound]
+'T4.Rad.retry_top' does not depend on any axioms
+'T4.Rad.entry_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZZSpeedArc
+'T4.Rad.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Rad.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Rad.rad_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Rad.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Rad.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Rad.enclose' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZZZZTransfer
+'T4.Rad.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Rad.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Rad.active_grid' depends on axioms: [propext, Quot.sound]
+'T4.Rad.audited_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Rad.audited_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Rad.all_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4ZeroWindow
+'T4.Oscillation.orth_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Oscillation.has_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Oscillation.five_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Oscillation.orth_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Oscillation.paired_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+compile T4Wide
+'T4.Oscillation.signs_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Oscillation.any_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Oscillation.even_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T4.Oscillation.even_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+kernel replay T4Envelope 35
+kernel replay T4Abel 4
+kernel replay T4Barrier 10
+kernel replay T4Contacts 22
+kernel replay T4Cutoff 12
+kernel replay T4Design 10
+kernel replay T4Effective 18
+kernel replay T4First 7
+kernel replay T4Fourteen 9
+kernel replay T4Implicit 4
+kernel replay T4Joint 8
+kernel replay T4Matched 8
+kernel replay T4Memory 12
+kernel replay T4Negative 8
+kernel replay T4Orders 23
+kernel replay T4Packing 51
+kernel replay T4Peak 16
+kernel replay T4RealArcs 6
+kernel replay T4Response 28
+kernel replay T4RolleChain 33
+kernel replay T4Scales 13
+kernel replay T4Strength 9
+kernel replay T4Sum 39
+kernel replay T4Surplus 16
+kernel replay T4Terminal 8
+kernel replay T4Transport 2
+kernel replay T4Turning 25
+kernel replay T4W00 89
+kernel replay T4W01 3
+kernel replay T4W02 3
+kernel replay T4W03 3
+kernel replay T4W04 3
+kernel replay T4W05 3
+kernel replay T4W06 3
+kernel replay T4W07 3
+kernel replay T4W08 3
+kernel replay T4W09 3
+kernel replay T4W10 3
+kernel replay T4W11 3
+kernel replay T4W12 3
+kernel replay T4W13 3
+kernel replay T4W14 3
+kernel replay T4W15 3
+kernel replay T4W16 3
+kernel replay T4W17 3
+kernel replay T4W18 3
+kernel replay T4W19 3
+kernel replay T4W20 3
+kernel replay T4W21 3
+kernel replay T4W22 3
+kernel replay T4W23 3
+kernel replay T4W24 3
+kernel replay T4W25 3
+kernel replay T4W26 3
+kernel replay T4W27 3
+kernel replay T4W28 3
+kernel replay T4W29 3
+kernel replay T4W30 3
+kernel replay T4W31 3
+kernel replay T4W32 3
+kernel replay T4W33 3
+kernel replay T4W34 3
+kernel replay T4Witness 70
+kernel replay T4YClosed 7
+kernel replay T4ZPartition 20
+kernel replay T4ZWitness 10
+kernel replay T4ZZReturn 49
+kernel replay T4ZZSlope 30
+kernel replay T4ZZTotal 48
+kernel replay T4ZZZCycles 26
+kernel replay T4ZZZGeometry 96
+kernel replay T4ZZZMesh 131
+kernel replay T4ZZZNodes 155
+kernel replay T4ZZZPhase 91
+kernel replay T4ZZZQuartic 8
+kernel replay T4ZZZSpeed 18
+kernel replay T4ZZZStep 60
+kernel replay T4ZZZTail 10
+kernel replay T4ZZZTiming 21
+kernel replay T4ZZZVisit 22
+kernel replay T4ZZZWeight 46
+kernel replay T4ZZZWindow 6
+kernel replay T4ZZZXLink 30
+kernel replay T4ZZZYAbel 13
+kernel replay T4ZZZZRadii 185
+kernel replay T4ZZZZSpeedArc 13
+kernel replay T4ZZZZTransfer 22
+kernel replay T4ZeroWindow 37
+kernel replay T4Wide 20
+done 89 modules, 1871 entries
